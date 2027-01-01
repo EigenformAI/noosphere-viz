@@ -1,17 +1,13 @@
 {
-  "window": "2026-06-25..2026-12-25",
-  "papers": 57239,
+  "window": "2026-07-02..2027-01-01",
+  "papers": 57299,
   "shipped": 20000,
   "min_cluster_size": 100,
-  "noise": 22741,
+  "noise": 21407,
   "months": {
-    "2026-06": {
-      "papers": 1561,
-      "days": 6
-    },
     "2026-07": {
-      "papers": 7252,
-      "days": 31
+      "papers": 6932,
+      "days": 30
     },
     "2026-08": {
       "papers": 7795,
@@ -30,601 +26,601 @@
       "days": 30
     },
     "2026-12": {
-      "papers": 8943,
-      "days": 24
+      "papers": 10884,
+      "days": 31
     }
   },
-  "partial_last_month": true,
+  "partial_last_month": false,
   "clusters": [
     {
-      "cluster_id": 41,
-      "size": 1038,
-      "keywords": "segmentation \u00b7 clinical \u00b7 medical \u00b7 image \u00b7 mri"
-    },
-    {
-      "cluster_id": 14,
-      "size": 1018,
-      "keywords": "speech \u00b7 audio \u00b7 music \u00b7 acoustic \u00b7 voice"
-    },
-    {
-      "cluster_id": 24,
-      "size": 967,
-      "keywords": "molecular \u00b7 protein \u00b7 chemical \u00b7 prediction \u00b7 molecules"
-    },
-    {
-      "cluster_id": 12,
-      "size": 820,
-      "keywords": "memory \u00b7 agents \u00b7 agent \u00b7 context \u00b7 retrieval"
-    },
-    {
-      "cluster_id": 51,
-      "size": 780,
-      "keywords": "forecasting \u00b7 series \u00b7 time \u00b7 temporal \u00b7 time-series"
-    },
-    {
-      "cluster_id": 7,
-      "size": 720,
-      "keywords": "teacher \u00b7 distillation \u00b7 student \u00b7 on-policy \u00b7 opd"
-    },
-    {
-      "cluster_id": 85,
-      "size": 681,
-      "keywords": "policy \u00b7 credit \u00b7 grpo \u00b7 reward \u00b7 reinforcement"
-    },
-    {
-      "cluster_id": 52,
-      "size": 678,
-      "keywords": "forecasting \u00b7 weather \u00b7 precipitation \u00b7 forecast \u00b7 forecasts"
-    },
-    {
-      "cluster_id": 69,
-      "size": 652,
-      "keywords": "clustering \u00b7 gaussian \u00b7 matrix \u00b7 kernel \u00b7 data"
-    },
-    {
-      "cluster_id": 57,
-      "size": 634,
-      "keywords": "video \u00b7 image \u00b7 scene \u00b7 gaussian \u00b7 object"
-    },
-    {
-      "cluster_id": 3,
-      "size": 622,
-      "keywords": "quantum \u00b7 classical \u00b7 circuit \u00b7 circuits \u00b7 reservoir"
-    },
-    {
-      "cluster_id": 45,
-      "size": 612,
-      "keywords": "clinical \u00b7 medical \u00b7 patient \u00b7 evidence \u00b7 reasoning"
-    },
-    {
-      "cluster_id": 78,
-      "size": 606,
-      "keywords": "vla \u00b7 robot \u00b7 action \u00b7 vision-language-action \u00b7 manipulation"
-    },
-    {
-      "cluster_id": 5,
-      "size": 599,
-      "keywords": "federated \u00b7 client \u00b7 clients \u00b7 learning \u00b7 data"
-    },
-    {
-      "cluster_id": 114,
-      "size": 572,
-      "keywords": "human \u00b7 intelligence \u00b7 systems \u00b7 generative \u00b7 students"
-    },
-    {
-      "cluster_id": 63,
-      "size": 564,
-      "keywords": "graph \u00b7 graphs \u00b7 node \u00b7 networks \u00b7 neural"
-    },
-    {
-      "cluster_id": 106,
-      "size": 550,
-      "keywords": "agents \u00b7 scientific \u00b7 research \u00b7 agent \u00b7 tasks"
-    },
-    {
-      "cluster_id": 49,
-      "size": 543,
-      "keywords": "attention \u00b7 transformers \u00b7 transformer \u00b7 softmax \u00b7 linear"
-    },
-    {
-      "cluster_id": 6,
-      "size": 515,
-      "keywords": "recommendation \u00b7 user \u00b7 item \u00b7 recommender \u00b7 items"
-    },
-    {
-      "cluster_id": 109,
-      "size": 512,
-      "keywords": "attack \u00b7 security \u00b7 agents \u00b7 injection \u00b7 agent"
-    },
-    {
-      "cluster_id": 105,
-      "size": 478,
-      "keywords": "reasoning \u00b7 cot \u00b7 answer \u00b7 chain-of-thought \u00b7 test-time"
-    },
-    {
-      "cluster_id": 33,
-      "size": 438,
-      "keywords": "quantization \u00b7 bit \u00b7 quantized \u00b7 ptq \u00b7 bits"
-    },
-    {
-      "cluster_id": 74,
-      "size": 416,
-      "keywords": "driving \u00b7 navigation \u00b7 autonomous \u00b7 planning \u00b7 vehicle"
-    },
-    {
-      "cluster_id": 46,
-      "size": 411,
-      "keywords": "eeg \u00b7 decoding \u00b7 brain \u00b7 neural \u00b7 foundation"
-    },
-    {
-      "cluster_id": 61,
-      "size": 403,
-      "keywords": "visual \u00b7 reasoning \u00b7 vlms \u00b7 image \u00b7 vision-language"
-    },
-    {
-      "cluster_id": 9,
-      "size": 399,
-      "keywords": "moe \u00b7 expert \u00b7 experts \u00b7 routing \u00b7 mixture-of-experts"
-    },
-    {
-      "cluster_id": 40,
-      "size": 396,
-      "keywords": "cache \u00b7 compression \u00b7 memory \u00b7 attention \u00b7 eviction"
-    },
-    {
-      "cluster_id": 23,
-      "size": 392,
-      "keywords": "skill \u00b7 skills \u00b7 agent \u00b7 agents \u00b7 execution"
-    },
-    {
-      "cluster_id": 36,
-      "size": 385,
-      "keywords": "pruning \u00b7 compression \u00b7 sparsity \u00b7 memory \u00b7 inference"
-    },
-    {
-      "cluster_id": 38,
-      "size": 381,
-      "keywords": "anomaly \u00b7 detection \u00b7 anomalies \u00b7 normal \u00b7 intrusion"
-    },
-    {
-      "cluster_id": 71,
-      "size": 372,
-      "keywords": "causal \u00b7 treatment \u00b7 discovery \u00b7 effects \u00b7 observational"
-    },
-    {
-      "cluster_id": 47,
-      "size": 348,
-      "keywords": "ecg \u00b7 wearable \u00b7 ppg \u00b7 clinical \u00b7 activity"
-    },
-    {
-      "cluster_id": 77,
-      "size": 348,
-      "keywords": "stochastic \u00b7 gradient \u00b7 convergence \u00b7 descent \u00b7 convex"
-    },
-    {
-      "cluster_id": 34,
-      "size": 345,
-      "keywords": "safety \u00b7 refusal \u00b7 harmful \u00b7 jailbreak \u00b7 alignment"
-    },
-    {
-      "cluster_id": 111,
-      "size": 342,
-      "keywords": "agent \u00b7 agents \u00b7 tool \u00b7 failure \u00b7 execution"
-    },
-    {
-      "cluster_id": 76,
-      "size": 341,
-      "keywords": "proof \u00b7 lean \u00b7 mathematical \u00b7 proofs \u00b7 formal"
-    },
-    {
-      "cluster_id": 101,
-      "size": 340,
-      "keywords": "rag \u00b7 retrieval \u00b7 retrieval-augmented \u00b7 generation \u00b7 evidence"
-    },
-    {
-      "cluster_id": 115,
-      "size": 340,
-      "keywords": "governance \u00b7 systems \u00b7 risk \u00b7 safety \u00b7 human"
-    },
-    {
-      "cluster_id": 21,
-      "size": 331,
-      "keywords": "energy \u00b7 gpu \u00b7 inference \u00b7 serving \u00b7 llm"
-    },
-    {
-      "cluster_id": 108,
-      "size": 323,
-      "keywords": "agent \u00b7 agents \u00b7 authorization \u00b7 safety \u00b7 policy"
-    },
-    {
-      "cluster_id": 13,
-      "size": 309,
-      "keywords": "harness \u00b7 harnesses \u00b7 agent \u00b7 agents \u00b7 evolution"
-    },
-    {
-      "cluster_id": 11,
-      "size": 306,
-      "keywords": "diffusion \u00b7 decoding \u00b7 tokens \u00b7 masked \u00b7 language"
-    },
-    {
-      "cluster_id": 93,
-      "size": 303,
-      "keywords": "flow \u00b7 matching \u00b7 velocity \u00b7 generative \u00b7 sampling"
-    },
-    {
-      "cluster_id": 80,
-      "size": 302,
-      "keywords": "policy \u00b7 critic \u00b7 learning \u00b7 bellman \u00b7 value"
-    },
-    {
-      "cluster_id": 73,
-      "size": 299,
-      "keywords": "regret \u00b7 bandits \u00b7 bandit \u00b7 qrt \u00b7 bound"
-    },
-    {
-      "cluster_id": 92,
-      "size": 295,
-      "keywords": "diffusion \u00b7 sampling \u00b7 score \u00b7 posterior \u00b7 generative"
-    },
-    {
-      "cluster_id": 39,
-      "size": 285,
-      "keywords": "channel \u00b7 wireless \u00b7 radio \u00b7 csi \u00b7 sensing"
-    },
-    {
-      "cluster_id": 19,
-      "size": 279,
-      "keywords": "concept \u00b7 icl \u00b7 in-context \u00b7 concepts \u00b7 learning"
-    },
-    {
-      "cluster_id": 86,
-      "size": 279,
-      "keywords": "reward \u00b7 rubric \u00b7 hacking \u00b7 search \u00b7 rubrics"
-    },
-    {
-      "cluster_id": 79,
-      "size": 277,
-      "keywords": "robot \u00b7 humanoid \u00b7 tactile \u00b7 manipulation \u00b7 motion"
-    },
-    {
-      "cluster_id": 64,
-      "size": 269,
-      "keywords": "tabular \u00b7 data \u00b7 foundation \u00b7 tfms \u00b7 synthetic"
-    },
-    {
-      "cluster_id": 91,
-      "size": 267,
-      "keywords": "surrogate \u00b7 plasma \u00b7 neural \u00b7 design \u00b7 prediction"
-    },
-    {
-      "cluster_id": 116,
-      "size": 265,
-      "keywords": "judge \u00b7 judges \u00b7 llm \u00b7 evaluation \u00b7 bias"
-    },
-    {
-      "cluster_id": 1,
-      "size": 246,
-      "keywords": "unlearning \u00b7 forget \u00b7 forgetting \u00b7 erasure \u00b7 deletion"
-    },
-    {
-      "cluster_id": 55,
-      "size": 236,
-      "keywords": "explanations \u00b7 xai \u00b7 fraud \u00b7 explanation \u00b7 transaction"
-    },
-    {
-      "cluster_id": 59,
-      "size": 227,
-      "keywords": "video \u00b7 memory \u00b7 visual \u00b7 understanding \u00b7 videos"
-    },
-    {
-      "cluster_id": 31,
-      "size": 226,
-      "keywords": "lora \u00b7 low-rank \u00b7 adapter \u00b7 adaptation \u00b7 adapters"
-    },
-    {
-      "cluster_id": 96,
-      "size": 221,
-      "keywords": "operator \u00b7 neural \u00b7 pde \u00b7 operators \u00b7 pdes"
-    },
-    {
-      "cluster_id": 30,
-      "size": 219,
-      "keywords": "continual \u00b7 forgetting \u00b7 learning \u00b7 plasticity \u00b7 sft"
-    },
-    {
-      "cluster_id": 2,
-      "size": 218,
-      "keywords": "jev \u00b7 decision \u00b7 option \u00b7 decisions \u00b7 typed"
-    },
-    {
-      "cluster_id": 97,
-      "size": 213,
-      "keywords": "physics-informed \u00b7 neural \u00b7 pinns \u00b7 networks \u00b7 pinn"
-    },
-    {
-      "cluster_id": 42,
-      "size": 197,
-      "keywords": "gene \u00b7 cell \u00b7 single-cell \u00b7 expression \u00b7 perturbation"
-    },
-    {
-      "cluster_id": 8,
-      "size": 194,
-      "keywords": "rtl \u00b7 design \u00b7 circuit \u00b7 analog \u00b7 designs"
-    },
-    {
-      "cluster_id": 88,
-      "size": 190,
-      "keywords": "jepa \u00b7 latent \u00b7 world \u00b7 predictive \u00b7 joint-embedding"
+      "cluster_id": 100,
+      "size": 1151,
+      "keywords": "llms \u00b7 llm \u00b7 human \u00b7 language \u00b7 social"
     },
     {
       "cluster_id": 70,
-      "size": 183,
-      "keywords": "conformal \u00b7 coverage \u00b7 prediction \u00b7 calibration \u00b7 shift"
+      "size": 1017,
+      "keywords": "gaussian \u00b7 clustering \u00b7 kernel \u00b7 matrix \u00b7 regression"
     },
     {
-      "cluster_id": 87,
-      "size": 182,
-      "keywords": "world \u00b7 latent \u00b7 planning \u00b7 action \u00b7 actions"
-    },
-    {
-      "cluster_id": 4,
-      "size": 179,
-      "keywords": "speculative \u00b7 decoding \u00b7 draft \u00b7 drafter \u00b7 target"
-    },
-    {
-      "cluster_id": 67,
-      "size": 172,
-      "keywords": "calibration \u00b7 trees \u00b7 feature \u00b7 decision \u00b7 tree"
-    },
-    {
-      "cluster_id": 89,
-      "size": 171,
-      "keywords": "reinforcement \u00b7 learning \u00b7 multi-agent \u00b7 reward \u00b7 policy"
-    },
-    {
-      "cluster_id": 53,
-      "size": 167,
-      "keywords": "adaptation \u00b7 tta \u00b7 test-time \u00b7 contrastive \u00b7 clip"
-    },
-    {
-      "cluster_id": 44,
-      "size": 160,
-      "keywords": "clinical \u00b7 patient \u00b7 prediction \u00b7 ehr \u00b7 health"
-    },
-    {
-      "cluster_id": 18,
-      "size": 156,
-      "keywords": "planning \u00b7 chess \u00b7 game \u00b7 games \u00b7 plan"
-    },
-    {
-      "cluster_id": 110,
-      "size": 156,
-      "keywords": "confidence \u00b7 uncertainty \u00b7 language \u00b7 llms \u00b7 calibration"
-    },
-    {
-      "cluster_id": 100,
-      "size": 153,
-      "keywords": "knowledge \u00b7 graph \u00b7 graphs \u00b7 reasoning \u00b7 kgs"
-    },
-    {
-      "cluster_id": 37,
-      "size": 151,
-      "keywords": "spiking \u00b7 snns \u00b7 neural \u00b7 networks \u00b7 snn"
-    },
-    {
-      "cluster_id": 98,
-      "size": 151,
-      "keywords": "agents \u00b7 agent \u00b7 experience \u00b7 tasks \u00b7 environments"
-    },
-    {
-      "cluster_id": 58,
-      "size": 150,
-      "keywords": "motion \u00b7 video \u00b7 egocentric \u00b7 generation \u00b7 camera"
-    },
-    {
-      "cluster_id": 90,
-      "size": 150,
-      "keywords": "policy \u00b7 offline \u00b7 reinforcement \u00b7 learning \u00b7 safe"
-    },
-    {
-      "cluster_id": 48,
-      "size": 149,
-      "keywords": "hallucination \u00b7 hallucinations \u00b7 detection \u00b7 language \u00b7 llms"
+      "cluster_id": 23,
+      "size": 989,
+      "keywords": "segmentation \u00b7 clinical \u00b7 mri \u00b7 medical \u00b7 image"
     },
     {
       "cluster_id": 107,
-      "size": 149,
-      "keywords": "agents \u00b7 llm \u00b7 multi-agent \u00b7 agent \u00b7 collusion"
-    },
-    {
-      "cluster_id": 113,
-      "size": 148,
-      "keywords": "persona \u00b7 human \u00b7 llms \u00b7 survey \u00b7 personas"
-    },
-    {
-      "cluster_id": 26,
-      "size": 146,
-      "keywords": "muon \u00b7 momentum \u00b7 optimizer \u00b7 adamw \u00b7 update"
-    },
-    {
-      "cluster_id": 17,
-      "size": 145,
-      "keywords": "optimization \u00b7 bayesian \u00b7 surrogate \u00b7 acquisition \u00b7 black-box"
-    },
-    {
-      "cluster_id": 50,
-      "size": 143,
-      "keywords": "looped \u00b7 depth \u00b7 loops \u00b7 loop \u00b7 transformers"
-    },
-    {
-      "cluster_id": 84,
-      "size": 138,
-      "keywords": "action \u00b7 world \u00b7 wams \u00b7 world-action \u00b7 future"
-    },
-    {
-      "cluster_id": 104,
-      "size": 138,
-      "keywords": "gui \u00b7 agents \u00b7 mobile \u00b7 task \u00b7 computer-use"
-    },
-    {
-      "cluster_id": 56,
-      "size": 136,
-      "keywords": "token \u00b7 visual \u00b7 tokens \u00b7 pruning \u00b7 compression"
+      "size": 974,
+      "keywords": "human \u00b7 systems \u00b7 governance \u00b7 intelligence \u00b7 artificial"
     },
     {
       "cluster_id": 62,
-      "size": 136,
-      "keywords": "spatial \u00b7 reasoning \u00b7 vlms \u00b7 visual \u00b7 grounding"
+      "size": 963,
+      "keywords": "world \u00b7 latent \u00b7 action \u00b7 planning \u00b7 actions"
     },
     {
-      "cluster_id": 25,
-      "size": 135,
-      "keywords": "preference \u00b7 dpo \u00b7 alignment \u00b7 reward \u00b7 optimization"
+      "cluster_id": 31,
+      "size": 917,
+      "keywords": "forecasting \u00b7 series \u00b7 time \u00b7 forecast \u00b7 time-series"
+    },
+    {
+      "cluster_id": 41,
+      "size": 857,
+      "keywords": "attention \u00b7 transformers \u00b7 looped \u00b7 transformer \u00b7 recurrent"
+    },
+    {
+      "cluster_id": 91,
+      "size": 825,
+      "keywords": "neural \u00b7 operator \u00b7 physics-informed \u00b7 pde \u00b7 equations"
+    },
+    {
+      "cluster_id": 7,
+      "size": 814,
+      "keywords": "memory \u00b7 agents \u00b7 agent \u00b7 retrieval \u00b7 context"
+    },
+    {
+      "cluster_id": 64,
+      "size": 741,
+      "keywords": "policy \u00b7 reward \u00b7 reinforcement \u00b7 grpo \u00b7 credit"
+    },
+    {
+      "cluster_id": 3,
+      "size": 722,
+      "keywords": "teacher \u00b7 distillation \u00b7 student \u00b7 on-policy \u00b7 opd"
+    },
+    {
+      "cluster_id": 2,
+      "size": 612,
+      "keywords": "quantum \u00b7 classical \u00b7 circuit \u00b7 circuits \u00b7 reservoir"
+    },
+    {
+      "cluster_id": 1,
+      "size": 601,
+      "keywords": "federated \u00b7 client \u00b7 clients \u00b7 learning \u00b7 data"
+    },
+    {
+      "cluster_id": 22,
+      "size": 537,
+      "keywords": "clinical \u00b7 medical \u00b7 patient \u00b7 evidence \u00b7 reasoning"
+    },
+    {
+      "cluster_id": 65,
+      "size": 505,
+      "keywords": "safety \u00b7 refusal \u00b7 harmful \u00b7 jailbreak \u00b7 attack"
+    },
+    {
+      "cluster_id": 9,
+      "size": 492,
+      "keywords": "recommendation \u00b7 user \u00b7 item \u00b7 recommender \u00b7 items"
+    },
+    {
+      "cluster_id": 76,
+      "size": 491,
+      "keywords": "visual \u00b7 reasoning \u00b7 vlms \u00b7 multimodal \u00b7 vision-language"
+    },
+    {
+      "cluster_id": 101,
+      "size": 473,
+      "keywords": "reasoning \u00b7 cot \u00b7 chain-of-thought \u00b7 answer \u00b7 latent"
+    },
+    {
+      "cluster_id": 114,
+      "size": 454,
+      "keywords": "agents \u00b7 agent \u00b7 tasks \u00b7 benchmark \u00b7 multi-agent"
+    },
+    {
+      "cluster_id": 86,
+      "size": 451,
+      "keywords": "vla \u00b7 vision-language-action \u00b7 action \u00b7 robot \u00b7 manipulation"
+    },
+    {
+      "cluster_id": 33,
+      "size": 443,
+      "keywords": "weather \u00b7 forecasting \u00b7 precipitation \u00b7 forecast \u00b7 climate"
+    },
+    {
+      "cluster_id": 75,
+      "size": 439,
+      "keywords": "navigation \u00b7 driving \u00b7 autonomous \u00b7 uav \u00b7 aerial"
+    },
+    {
+      "cluster_id": 59,
+      "size": 426,
+      "keywords": "regret \u00b7 bandits \u00b7 qrt \u00b7 bandit \u00b7 bound"
+    },
+    {
+      "cluster_id": 42,
+      "size": 418,
+      "keywords": "cache \u00b7 attention \u00b7 compression \u00b7 memory \u00b7 eviction"
+    },
+    {
+      "cluster_id": 71,
+      "size": 412,
+      "keywords": "graph \u00b7 node \u00b7 graphs \u00b7 neural \u00b7 networks"
+    },
+    {
+      "cluster_id": 46,
+      "size": 405,
+      "keywords": "anomaly \u00b7 detection \u00b7 temporal \u00b7 anomalies \u00b7 normal"
+    },
+    {
+      "cluster_id": 27,
+      "size": 396,
+      "keywords": "moe \u00b7 expert \u00b7 experts \u00b7 routing \u00b7 mixture-of-experts"
+    },
+    {
+      "cluster_id": 47,
+      "size": 395,
+      "keywords": "lora \u00b7 fine-tuning \u00b7 adapter \u00b7 adaptation \u00b7 low-rank"
+    },
+    {
+      "cluster_id": 24,
+      "size": 390,
+      "keywords": "eeg \u00b7 decoding \u00b7 brain \u00b7 neural \u00b7 foundation"
+    },
+    {
+      "cluster_id": 40,
+      "size": 382,
+      "keywords": "quantization \u00b7 bit \u00b7 quantized \u00b7 ptq \u00b7 bits"
+    },
+    {
+      "cluster_id": 50,
+      "size": 370,
+      "keywords": "skill \u00b7 skills \u00b7 agent \u00b7 agents \u00b7 execution"
+    },
+    {
+      "cluster_id": 111,
+      "size": 368,
+      "keywords": "security \u00b7 attack \u00b7 vulnerability \u00b7 agents \u00b7 agent"
+    },
+    {
+      "cluster_id": 79,
+      "size": 343,
+      "keywords": "stochastic \u00b7 gradient \u00b7 convex \u00b7 descent \u00b7 convergence"
+    },
+    {
+      "cluster_id": 28,
+      "size": 336,
+      "keywords": "speech \u00b7 audio \u00b7 speaker \u00b7 voice \u00b7 asr"
+    },
+    {
+      "cluster_id": 97,
+      "size": 336,
+      "keywords": "proof \u00b7 lean \u00b7 mathematical \u00b7 proofs \u00b7 formal"
+    },
+    {
+      "cluster_id": 94,
+      "size": 333,
+      "keywords": "rag \u00b7 retrieval \u00b7 retrieval-augmented \u00b7 generation \u00b7 evidence"
+    },
+    {
+      "cluster_id": 4,
+      "size": 331,
+      "keywords": "diffusion \u00b7 decoding \u00b7 language \u00b7 masked \u00b7 tokens"
+    },
+    {
+      "cluster_id": 56,
+      "size": 328,
+      "keywords": "transport \u00b7 optimal \u00b7 bayesian \u00b7 sampling \u00b7 langevin"
+    },
+    {
+      "cluster_id": 57,
+      "size": 326,
+      "keywords": "visual \u00b7 token \u00b7 tokens \u00b7 pruning \u00b7 multimodal"
+    },
+    {
+      "cluster_id": 12,
+      "size": 318,
+      "keywords": "harness \u00b7 harnesses \u00b7 agent \u00b7 agents \u00b7 execution"
+    },
+    {
+      "cluster_id": 85,
+      "size": 315,
+      "keywords": "humanoid \u00b7 robot \u00b7 motion \u00b7 tactile \u00b7 manipulation"
+    },
+    {
+      "cluster_id": 83,
+      "size": 313,
+      "keywords": "conformal \u00b7 prediction \u00b7 calibration \u00b7 coverage \u00b7 shift"
+    },
+    {
+      "cluster_id": 116,
+      "size": 303,
+      "keywords": "agent \u00b7 agents \u00b7 tool \u00b7 failure \u00b7 execution"
+    },
+    {
+      "cluster_id": 89,
+      "size": 293,
+      "keywords": "diffusion \u00b7 sampling \u00b7 score \u00b7 noise \u00b7 generative"
+    },
+    {
+      "cluster_id": 17,
+      "size": 291,
+      "keywords": "protein \u00b7 molecular \u00b7 design \u00b7 sequence \u00b7 proteins"
+    },
+    {
+      "cluster_id": 88,
+      "size": 290,
+      "keywords": "flow \u00b7 matching \u00b7 velocity \u00b7 generative \u00b7 sampling"
+    },
+    {
+      "cluster_id": 113,
+      "size": 290,
+      "keywords": "scientific \u00b7 research \u00b7 agents \u00b7 agent \u00b7 tasks"
+    },
+    {
+      "cluster_id": 29,
+      "size": 284,
+      "keywords": "music \u00b7 audio \u00b7 musical \u00b7 speech \u00b7 deepfake"
+    },
+    {
+      "cluster_id": 80,
+      "size": 278,
+      "keywords": "networks \u00b7 relu \u00b7 neural \u00b7 network \u00b7 width"
+    },
+    {
+      "cluster_id": 36,
+      "size": 277,
+      "keywords": "energy \u00b7 gpu \u00b7 serving \u00b7 inference \u00b7 llm"
+    },
+    {
+      "cluster_id": 43,
+      "size": 270,
+      "keywords": "channel \u00b7 wireless \u00b7 radio \u00b7 sensing \u00b7 csi"
+    },
+    {
+      "cluster_id": 58,
+      "size": 268,
+      "keywords": "tabular \u00b7 foundation \u00b7 tfms \u00b7 data \u00b7 in-context"
+    },
+    {
+      "cluster_id": 73,
+      "size": 268,
+      "keywords": "gaussian \u00b7 scene \u00b7 splatting \u00b7 reconstruction \u00b7 geometric"
+    },
+    {
+      "cluster_id": 115,
+      "size": 261,
+      "keywords": "agents \u00b7 coding \u00b7 agent \u00b7 code \u00b7 repository"
+    },
+    {
+      "cluster_id": 61,
+      "size": 252,
+      "keywords": "policy \u00b7 reinforcement \u00b7 learning \u00b7 offline \u00b7 policies"
+    },
+    {
+      "cluster_id": 66,
+      "size": 252,
+      "keywords": "motion \u00b7 video \u00b7 egocentric \u00b7 generation \u00b7 camera"
+    },
+    {
+      "cluster_id": 55,
+      "size": 235,
+      "keywords": "radar \u00b7 detection \u00b7 segmentation \u00b7 object \u00b7 lidar"
+    },
+    {
+      "cluster_id": 6,
+      "size": 225,
+      "keywords": "jev \u00b7 decision \u00b7 option \u00b7 decisions \u00b7 typed"
+    },
+    {
+      "cluster_id": 106,
+      "size": 225,
+      "keywords": "gui \u00b7 agents \u00b7 mobile \u00b7 task \u00b7 agent"
+    },
+    {
+      "cluster_id": 19,
+      "size": 217,
+      "keywords": "ecg \u00b7 ppg \u00b7 cardiac \u00b7 physiological \u00b7 waveform"
+    },
+    {
+      "cluster_id": 11,
+      "size": 204,
+      "keywords": "unlearning \u00b7 forget \u00b7 forgetting \u00b7 deletion \u00b7 knowledge"
+    },
+    {
+      "cluster_id": 38,
+      "size": 204,
+      "keywords": "concept \u00b7 clip \u00b7 visual \u00b7 concepts \u00b7 vision-language"
+    },
+    {
+      "cluster_id": 51,
+      "size": 203,
+      "keywords": "search \u00b7 optimization \u00b7 hacking \u00b7 reward \u00b7 evolutionary"
+    },
+    {
+      "cluster_id": 78,
+      "size": 203,
+      "keywords": "causal \u00b7 discovery \u00b7 variables \u00b7 graph \u00b7 data"
+    },
+    {
+      "cluster_id": 13,
+      "size": 197,
+      "keywords": "gene \u00b7 cell \u00b7 expression \u00b7 perturbation \u00b7 single-cell"
+    },
+    {
+      "cluster_id": 5,
+      "size": 194,
+      "keywords": "speculative \u00b7 decoding \u00b7 draft \u00b7 drafter \u00b7 target"
+    },
+    {
+      "cluster_id": 26,
+      "size": 191,
+      "keywords": "rtl \u00b7 design \u00b7 circuit \u00b7 analog \u00b7 designs"
+    },
+    {
+      "cluster_id": 52,
+      "size": 184,
+      "keywords": "editing \u00b7 video \u00b7 image \u00b7 detection \u00b7 anomaly"
+    },
+    {
+      "cluster_id": 82,
+      "size": 183,
+      "keywords": "video \u00b7 memory \u00b7 streaming \u00b7 visual \u00b7 temporal"
+    },
+    {
+      "cluster_id": 98,
+      "size": 182,
+      "keywords": "ontology \u00b7 financial \u00b7 llms \u00b7 code \u00b7 evidence"
+    },
+    {
+      "cluster_id": 99,
+      "size": 175,
+      "keywords": "hallucination \u00b7 hallucinations \u00b7 detection \u00b7 visual \u00b7 language"
+    },
+    {
+      "cluster_id": 109,
+      "size": 172,
+      "keywords": "agents \u00b7 llm \u00b7 multi-agent \u00b7 agent \u00b7 collusion"
+    },
+    {
+      "cluster_id": 103,
+      "size": 171,
+      "keywords": "confidence \u00b7 uncertainty \u00b7 language \u00b7 llms \u00b7 calibration"
+    },
+    {
+      "cluster_id": 60,
+      "size": 166,
+      "keywords": "policy \u00b7 mdps \u00b7 bellman \u00b7 markov \u00b7 optimal"
+    },
+    {
+      "cluster_id": 21,
+      "size": 162,
+      "keywords": "clinical \u00b7 patient \u00b7 ehr \u00b7 prediction \u00b7 health"
+    },
+    {
+      "cluster_id": 18,
+      "size": 160,
+      "keywords": "weights \u00b7 weight-space \u00b7 weight \u00b7 programming \u00b7 edit"
+    },
+    {
+      "cluster_id": 104,
+      "size": 160,
+      "keywords": "reasoning \u00b7 llms \u00b7 logical \u00b7 language \u00b7 llm"
+    },
+    {
+      "cluster_id": 84,
+      "size": 159,
+      "keywords": "fairness \u00b7 trees \u00b7 decision \u00b7 tree \u00b7 rashomon"
+    },
+    {
+      "cluster_id": 49,
+      "size": 156,
+      "keywords": "traffic \u00b7 mobility \u00b7 forecasting \u00b7 urban \u00b7 spatial"
+    },
+    {
+      "cluster_id": 72,
+      "size": 154,
+      "keywords": "data \u00b7 drift \u00b7 synthetic \u00b7 calibration \u00b7 label"
+    },
+    {
+      "cluster_id": 44,
+      "size": 153,
+      "keywords": "continual \u00b7 forgetting \u00b7 learning \u00b7 plasticity \u00b7 tasks"
+    },
+    {
+      "cluster_id": 108,
+      "size": 152,
+      "keywords": "agent \u00b7 agents \u00b7 authorization \u00b7 authority \u00b7 trust"
+    },
+    {
+      "cluster_id": 74,
+      "size": 151,
+      "keywords": "spatial \u00b7 reasoning \u00b7 visual \u00b7 vlms \u00b7 grounding"
+    },
+    {
+      "cluster_id": 96,
+      "size": 151,
+      "keywords": "game \u00b7 games \u00b7 chess \u00b7 agents \u00b7 play"
+    },
+    {
+      "cluster_id": 34,
+      "size": 148,
+      "keywords": "optimization \u00b7 bayesian \u00b7 surrogate \u00b7 acquisition \u00b7 design"
+    },
+    {
+      "cluster_id": 93,
+      "size": 145,
+      "keywords": "knowledge \u00b7 graph \u00b7 graphs \u00b7 reasoning \u00b7 kgs"
+    },
+    {
+      "cluster_id": 112,
+      "size": 142,
+      "keywords": "tool \u00b7 agent \u00b7 agents \u00b7 verifier \u00b7 verification"
+    },
+    {
+      "cluster_id": 35,
+      "size": 140,
+      "keywords": "preference \u00b7 dpo \u00b7 alignment \u00b7 optimization \u00b7 reward"
+    },
+    {
+      "cluster_id": 117,
+      "size": 140,
+      "keywords": "authorization \u00b7 agent \u00b7 agents \u00b7 safety \u00b7 action"
     },
     {
       "cluster_id": 10,
+      "size": 139,
+      "keywords": "muon \u00b7 adamw \u00b7 optimizer \u00b7 momentum \u00b7 update"
+    },
+    {
+      "cluster_id": 87,
+      "size": 139,
+      "keywords": "robot \u00b7 policy \u00b7 policies \u00b7 manipulation \u00b7 action"
+    },
+    {
+      "cluster_id": 90,
+      "size": 136,
+      "keywords": "diffusion \u00b7 reward \u00b7 distillation \u00b7 generation \u00b7 denoising"
+    },
+    {
+      "cluster_id": 48,
       "size": 134,
       "keywords": "privacy \u00b7 private \u00b7 differentially \u00b7 differential \u00b7 data"
     },
     {
-      "cluster_id": 117,
-      "size": 134,
-      "keywords": "sycophancy \u00b7 llms \u00b7 user \u00b7 language \u00b7 alignment"
-    },
-    {
-      "cluster_id": 29,
-      "size": 130,
-      "keywords": "weights \u00b7 weight-space \u00b7 weight \u00b7 programming \u00b7 wsp"
-    },
-    {
-      "cluster_id": 66,
-      "size": 127,
-      "keywords": "policy \u00b7 flow \u00b7 control \u00b7 policies \u00b7 learning"
-    },
-    {
-      "cluster_id": 81,
-      "size": 127,
-      "keywords": "regret \u00b7 games \u00b7 qrt \u00b7 equilibrium \u00b7 algorithm"
-    },
-    {
-      "cluster_id": 65,
-      "size": 126,
-      "keywords": "gaussian \u00b7 posterior \u00b7 bayesian \u00b7 process \u00b7 processes"
-    },
-    {
-      "cluster_id": 60,
-      "size": 125,
-      "keywords": "video \u00b7 editing \u00b7 generation \u00b7 videos \u00b7 visual"
-    },
-    {
-      "cluster_id": 112,
-      "size": 124,
-      "keywords": "agents \u00b7 code \u00b7 coding \u00b7 agent \u00b7 repository"
-    },
-    {
-      "cluster_id": 0,
-      "size": 117,
-      "keywords": "watermarking \u00b7 watermark \u00b7 watermarks \u00b7 detection \u00b7 text"
-    },
-    {
       "cluster_id": 102,
-      "size": 117,
-      "keywords": "workflow \u00b7 agents \u00b7 agent \u00b7 workflows \u00b7 search"
+      "size": 131,
+      "keywords": "agents \u00b7 agent \u00b7 environments \u00b7 tasks \u00b7 task"
     },
     {
       "cluster_id": 16,
-      "size": 116,
-      "keywords": "routing \u00b7 router \u00b7 cost \u00b7 routers \u00b7 llm"
+      "size": 128,
+      "keywords": "molecular \u00b7 molecules \u00b7 chemical \u00b7 property \u00b7 generation"
     },
     {
-      "cluster_id": 22,
-      "size": 116,
-      "keywords": "kernel \u00b7 kernels \u00b7 gpu \u00b7 optimization \u00b7 cuda"
+      "cluster_id": 63,
+      "size": 128,
+      "keywords": "reinforcement \u00b7 learning \u00b7 multi-agent \u00b7 policy \u00b7 marl"
     },
     {
-      "cluster_id": 20,
-      "size": 114,
-      "keywords": "physics \u00b7 collider \u00b7 data \u00b7 particle \u00b7 reconstruction"
-    },
-    {
-      "cluster_id": 35,
-      "size": 113,
-      "keywords": "steering \u00b7 activation \u00b7 vectors \u00b7 direction \u00b7 vector"
-    },
-    {
-      "cluster_id": 82,
-      "size": 113,
-      "keywords": "networks \u00b7 neural \u00b7 gradient \u00b7 training \u00b7 learning"
-    },
-    {
-      "cluster_id": 103,
-      "size": 113,
-      "keywords": "ontology \u00b7 knowledge \u00b7 ontologies \u00b7 code \u00b7 llms"
-    },
-    {
-      "cluster_id": 72,
-      "size": 111,
-      "keywords": "world \u00b7 video \u00b7 action \u00b7 state \u00b7 agents"
-    },
-    {
-      "cluster_id": 27,
-      "size": 110,
-      "keywords": "multimodal \u00b7 modality \u00b7 modalities \u00b7 fusion \u00b7 cross-modal"
-    },
-    {
-      "cluster_id": 94,
-      "size": 110,
-      "keywords": "financial \u00b7 news \u00b7 llms \u00b7 llm \u00b7 forecasting"
-    },
-    {
-      "cluster_id": 43,
-      "size": 109,
-      "keywords": "fairness \u00b7 fair \u00b7 demographic \u00b7 parity \u00b7 groups"
-    },
-    {
-      "cluster_id": 83,
-      "size": 109,
-      "keywords": "relu \u00b7 networks \u00b7 approximation \u00b7 width \u00b7 neural"
-    },
-    {
-      "cluster_id": 99,
-      "size": 109,
-      "keywords": "self-improvement \u00b7 recursive \u00b7 rsi \u00b7 agent \u00b7 agents"
+      "cluster_id": 37,
+      "size": 127,
+      "keywords": "kernel \u00b7 kernels \u00b7 gpu \u00b7 optimization \u00b7 hardware"
     },
     {
       "cluster_id": 95,
-      "size": 105,
-      "keywords": "dynamics \u00b7 equations \u00b7 pde \u00b7 systems \u00b7 differential"
-    },
-    {
-      "cluster_id": 28,
-      "size": 104,
-      "keywords": "visual \u00b7 chart \u00b7 scientific \u00b7 figure \u00b7 figures"
-    },
-    {
-      "cluster_id": 75,
-      "size": 103,
-      "keywords": "routing \u00b7 traffic \u00b7 vehicle \u00b7 problem \u00b7 reinforcement"
-    },
-    {
-      "cluster_id": 32,
-      "size": 102,
-      "keywords": "fault \u00b7 diagnosis \u00b7 maintenance \u00b7 rul \u00b7 sensor"
-    },
-    {
-      "cluster_id": 68,
-      "size": 102,
-      "keywords": "dimension \u00b7 varepsilon \u00b7 pac \u00b7 log \u00b7 learning"
-    },
-    {
-      "cluster_id": 15,
-      "size": 100,
-      "keywords": "images \u00b7 face \u00b7 image \u00b7 detection \u00b7 ai-generated"
+      "size": 127,
+      "keywords": "self-improvement \u00b7 recursive \u00b7 rsi \u00b7 agents \u00b7 agent"
     },
     {
       "cluster_id": 54,
-      "size": 100,
-      "keywords": "adversarial \u00b7 learning \u00b7 robustness \u00b7 class-incremental \u00b7 cil"
+      "size": 126,
+      "keywords": "regret \u00b7 online \u00b7 convex \u00b7 qrt \u00b7 log"
+    },
+    {
+      "cluster_id": 110,
+      "size": 126,
+      "keywords": "injection \u00b7 prompt \u00b7 attack \u00b7 attacks \u00b7 agents"
+    },
+    {
+      "cluster_id": 77,
+      "size": 125,
+      "keywords": "treatment \u00b7 causal \u00b7 effects \u00b7 effect \u00b7 estimation"
+    },
+    {
+      "cluster_id": 81,
+      "size": 125,
+      "keywords": "video \u00b7 evidence \u00b7 visual \u00b7 understanding \u00b7 reasoning"
+    },
+    {
+      "cluster_id": 92,
+      "size": 125,
+      "keywords": "plasma \u00b7 surrogate \u00b7 tokamak \u00b7 design \u00b7 prediction"
+    },
+    {
+      "cluster_id": 25,
+      "size": 124,
+      "keywords": "planning \u00b7 plan \u00b7 plans \u00b7 pddl \u00b7 task"
+    },
+    {
+      "cluster_id": 45,
+      "size": 122,
+      "keywords": "spiking \u00b7 snns \u00b7 neural \u00b7 networks \u00b7 snn"
+    },
+    {
+      "cluster_id": 8,
+      "size": 121,
+      "keywords": "steering \u00b7 activation \u00b7 vectors \u00b7 direction \u00b7 behavior"
+    },
+    {
+      "cluster_id": 0,
+      "size": 119,
+      "keywords": "watermarking \u00b7 watermark \u00b7 watermarks \u00b7 detection \u00b7 text"
+    },
+    {
+      "cluster_id": 39,
+      "size": 119,
+      "keywords": "compression \u00b7 quantization \u00b7 memory \u00b7 bit \u00b7 accuracy"
+    },
+    {
+      "cluster_id": 67,
+      "size": 118,
+      "keywords": "explanations \u00b7 xai \u00b7 explanation \u00b7 explainable \u00b7 attribution"
+    },
+    {
+      "cluster_id": 15,
+      "size": 116,
+      "keywords": "crystal \u00b7 materials \u00b7 prediction \u00b7 structures \u00b7 chemical"
+    },
+    {
+      "cluster_id": 20,
+      "size": 109,
+      "keywords": "har \u00b7 activity \u00b7 recognition \u00b7 wearable \u00b7 gait"
+    },
+    {
+      "cluster_id": 53,
+      "size": 109,
+      "keywords": "routing \u00b7 router \u00b7 routers \u00b7 cost \u00b7 llm"
+    },
+    {
+      "cluster_id": 68,
+      "size": 108,
+      "keywords": "dimension \u00b7 log \u00b7 learning \u00b7 sample \u00b7 pac"
+    },
+    {
+      "cluster_id": 69,
+      "size": 106,
+      "keywords": "robot \u00b7 manipulation \u00b7 physical \u00b7 tasks \u00b7 embodied"
+    },
+    {
+      "cluster_id": 14,
+      "size": 105,
+      "keywords": "interatomic \u00b7 potentials \u00b7 density \u00b7 mlips \u00b7 equivariant"
+    },
+    {
+      "cluster_id": 105,
+      "size": 105,
+      "keywords": "workflow \u00b7 agents \u00b7 agent \u00b7 workflows \u00b7 agentic"
+    },
+    {
+      "cluster_id": 32,
+      "size": 103,
+      "keywords": "earth \u00b7 geospatial \u00b7 foundation \u00b7 satellite \u00b7 data"
+    },
+    {
+      "cluster_id": 30,
+      "size": 102,
+      "keywords": "fault \u00b7 diagnosis \u00b7 maintenance \u00b7 sensor \u00b7 rul"
     }
   ]
 }
